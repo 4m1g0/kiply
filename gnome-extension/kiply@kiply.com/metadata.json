@@ -1,0 +1,8 @@
+{
+  "uuid": "kiply@kiply.com",
+  "name": "Kiply",
+  "description": "Window collector for Kiply, a local activity tracker. Reports the focused window, the open windows (title, application, minimised state), idle time and screen-lock state to the local Kiply daemon on 127.0.0.1, and a screenshot of the focused window when screenshots are turned on in Kiply. Nothing leaves the machine.",
+  "shell-version": ["49", "50", "51"],
+  "session-modes": ["user", "unlock-dialog"],
+  "version": 1
+}

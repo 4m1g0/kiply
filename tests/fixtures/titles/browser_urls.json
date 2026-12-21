@@ -1,0 +1,166 @@
+{
+ "cases": [
+  {
+   "url": "https://github.com/AcmeLabs/atlas/pull/482",
+   "masked": "https://github.com/AcmeLabs/atlas/pull/482",
+   "domain": "github.com",
+   "host": "github.com"
+  },
+  {
+   "url": "https://github.com/AcmeLabs/atlas/pull/482/files",
+   "masked": "https://github.com/AcmeLabs/atlas/pull/482",
+   "domain": "github.com",
+   "host": "github.com"
+  },
+  {
+   "url": "https://www.example.com/a/b/c/d/e/f",
+   "masked": "https://www.example.com/a/b/c/d",
+   "domain": "example.com",
+   "host": "www.example.com"
+  },
+  {
+   "url": "https://docs.google.com/document/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/edit",
+   "masked": "https://docs.google.com/document/d/*/edit",
+   "domain": "docs.google.com",
+   "host": "docs.google.com"
+  },
+  {
+   "url": "https://example.com/files/0123456789abcdef0123/view",
+   "masked": "https://example.com/files/*/view",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://example.com/x/0123456789abcdef/y",
+   "masked": "https://example.com/x/*/y",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://example.com/x/0123456789abcde/y",
+   "masked": "https://example.com/x/0123456789abcde/y",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://example.com/u/f47ac10b-58cc-4372-a567-0e02b2c3d479",
+   "masked": "https://example.com/u/*",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://example.com/a?token=secret#frag",
+   "masked": "https://example.com/a",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://example.com/users/john.doe@corp.com/profile",
+   "masked": "https://example.com/users/*/profile",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://example.com/users/john%40corp.com/profile",
+   "masked": "https://example.com/users/*/profile",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://example.com/t/eyJhbGciOiJIUzI1NiJ9.payload.sig",
+   "masked": "https://example.com/t/*",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "http://localhost:3000/dashboard",
+   "masked": "http://localhost:3000/dashboard",
+   "domain": "localhost",
+   "host": "localhost:3000"
+  },
+  {
+   "url": "https://example.com:443/a",
+   "masked": "https://example.com/a",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://user:pass@example.com/a",
+   "masked": "https://example.com/a",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://EXAMPLE.com./Path",
+   "masked": "https://example.com/Path",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://[::1]:8080/x",
+   "masked": "https://[::1]:8080/x",
+   "domain": "::1",
+   "host": "[::1]:8080"
+  },
+  {
+   "url": "https://example.com",
+   "masked": "https://example.com",
+   "domain": "example.com",
+   "host": "example.com"
+  },
+  {
+   "url": "https://openproject.acme.example/projects/apex/work_packages/4217/activity",
+   "masked": "https://openproject.acme.example/projects/apex/work_packages/4217",
+   "domain": "openproject.acme.example",
+   "host": "openproject.acme.example"
+  },
+  {
+   "url": "chrome://settings",
+   "masked": null
+  },
+  {
+   "url": "chrome-extension://abc/page.html",
+   "masked": null
+  },
+  {
+   "url": "file:///etc/passwd",
+   "masked": null
+  },
+  {
+   "url": "javascript:alert(1)",
+   "masked": null
+  },
+  {
+   "url": "data:text/html,hi",
+   "masked": null
+  },
+  {
+   "url": "about:blank",
+   "masked": null
+  },
+  {
+   "url": "https://",
+   "masked": null
+  },
+  {
+   "url": "https://exa mple.com/",
+   "masked": null
+  },
+  {
+   "url": "https://[::1/x",
+   "masked": null
+  },
+  {
+   "url": "",
+   "masked": null
+  },
+  {
+   "url": null,
+   "masked": null
+  },
+  {
+   "url": 12,
+   "masked": null
+  }
+ ]
+}

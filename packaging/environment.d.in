@@ -1,0 +1,5 @@
+# Written by Kiply's install.sh because KIPLY_CONFIG_DIR is not the default.
+# systemd reads environment.d at login and hands the variable to the user session, including the
+# gnome-shell process: the GNOME extension takes its extension.json from there (terminal exports never
+# reach the shell). Log out and in once after changing it. Remove the file to go back to the default.
+KIPLY_CONFIG_DIR=@CONFIG_DIR@

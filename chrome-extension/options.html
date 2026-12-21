@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Kiply browser collector - options</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>Kiply browser collector</h1>
+    <p class="lead">
+      Reports your open windows and tabs to the Kiply daemon running on this computer.
+      Normally there is nothing to enter here: the daemon writes a pairing file into this extension's
+      folder and the extension reads it by itself.
+      <a id="open-ui" href="http://127.0.0.1:8731/" target="_blank" rel="noopener">Open the daemon web UI</a>
+      (run <code>kiply open</code> if it asks for a session).
+    </p>
+
+    <section id="status-section" aria-labelledby="status-title">
+      <h2 id="status-title">Status</h2>
+      <dl>
+        <dt>Configuration</dt><dd id="st-source">-</dd>
+        <dt>Pairing file</dt><dd id="st-pairing">-</dd>
+        <dt>State</dt><dd id="st-state">-</dd>
+        <dt>Last successful send</dt><dd id="st-last-ok">-</dd>
+        <dt>Queued samples</dt><dd id="st-queue">-</dd>
+        <dt>Daemon pause</dt><dd id="st-paused">-</dd>
+        <dt>Last error</dt><dd id="st-error">-</dd>
+        <dt>Mail message</dt><dd id="st-mail">-</dd>
+        <dt>Teams call</dt><dd id="st-teams">-</dd>
+        <dt>Instance id</dt><dd id="st-instance"><code>-</code></dd>
+      </dl>
+    </section>
+
+    <form id="form" autocomplete="off" novalidate>
+      <fieldset id="override">
+        <legend>Manual override (optional)</legend>
+        <p class="hint">
+          Only needed when there is no pairing file or you want to talk to another daemon on this computer.
+          A token saved here takes precedence over the pairing file; <em>Clear override</em> goes back to it.
+        </p>
+
+        <label for="url">Daemon URL</label>
+        <input id="url" name="url" type="text" spellcheck="false" placeholder="http://127.0.0.1:8731 (default)">
+        <p class="hint">Only <code>http://127.0.0.1[:port]</code> and <code>http://localhost[:port]</code> are accepted, so the tab titles can never be sent to another machine.</p>
+
+        <label for="token">Token</label>
+        <div class="row">
+          <input id="token" name="token" type="password" spellcheck="false" placeholder="empty = use the pairing file">
+          <button type="button" id="toggle-token" class="secondary" aria-controls="token">Show</button>
+        </div>
+
+        <div class="row actions-inline">
+          <button type="button" id="clear" class="secondary">Clear override</button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>This browser profile</legend>
+        <label for="label">Label (optional)</label>
+        <input id="label" name="label" type="text" maxlength="64" placeholder="e.g. Work profile">
+        <p class="hint">Distinguishes several Chrome profiles that report to the same daemon.</p>
+
+        <label class="check">
+          <input id="sendQueryStrings" type="checkbox">
+          <span>Send query strings and fragments</span>
+        </label>
+        <p class="hint">Off by default: only <code>origin + path</code> is sent (<code>https://github.com/org/repo/pull/1</code>, never <code class="nw">?token=...</code>).</p>
+        <label class="check">
+          <input id="trackIncognito" type="checkbox">
+          <span>Track incognito windows</span>
+        </label>
+        <p class="hint">Off by default: incognito windows are reported without URL and title. This only has an effect if you also enabled "Allow in Incognito" for this extension in <code>chrome://extensions</code>.</p>
+      </fieldset>
+
+      <div class="row actions">
+        <button type="submit" id="save">Save</button>
+        <button type="button" id="test" class="secondary">Test connection</button>
+      </div>
+      <p id="message" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

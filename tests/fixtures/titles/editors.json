@@ -1,0 +1,31 @@
+{
+ "comment": "Window titles of the code editors of enrich.titles.EDITORS (synthetic projects). project (none) = the title names no project.",
+ "cases": [
+  {"wm_class": "jetbrains-pycharm", "title": "atlas – main.py", "product": "PyCharm", "project": "atlas", "file": "main.py"},
+  {"wm_class": "jetbrains-pycharm-ce", "title": "atlas – reports/export.py", "product": "PyCharm CE", "project": "atlas", "file": "export.py"},
+  {"wm_class": "jetbrains-idea", "title": "harbor – Service.kt [harbor.main]", "product": "IntelliJ IDEA", "project": "harbor", "file": "Service.kt"},
+  {"wm_class": "jetbrains-clion", "title": "harbor [~/src/harbor] – src/main.cpp", "product": "CLion", "project": "harbor", "file": "main.cpp"},
+  {"wm_class": "jetbrains-studio", "title": "atlas – MainActivity.kt", "product": "Android Studio", "project": "atlas", "file": "MainActivity.kt"},
+  {"app_id": "com.jetbrains.IntelliJ-IDEA-Community", "title": "atlas – build.gradle.kts", "product": "IntelliJ IDEA CE", "project": "atlas", "file": "build.gradle.kts"},
+  {"wm_class": "jetbrains-goland", "title": "Settings", "product": "GoLand", "project": "(none)", "file": null},
+  {"wm_class": "jetbrains-rider", "title": "Welcome to Rider", "product": "Rider", "project": "(none)", "file": null},
+  {"wm_class": "jetbrains-webstorm", "title": "", "product": "WebStorm", "project": "(none)", "file": null},
+  {"app_id": "dev.zed.Zed", "title": "atlas — src/main.rs", "product": "Zed", "project": "atlas", "file": "main.rs"},
+  {"app_id": "dev.zed.Zed-Preview", "title": "atlas, harbor ↗ — README.md", "product": "Zed", "project": "atlas, harbor", "file": "README.md"},
+  {"wm_class": "zed", "title": "harbor", "product": "Zed", "project": "harbor", "file": null},
+  {"app_id": "dev.zed.Zed", "title": "empty project", "product": "Zed", "project": "(none)", "file": null},
+  {"wm_class": "sublime_text", "title": "~/src/atlas/notes.md (atlas) - Sublime Text", "product": "Sublime Text", "project": "atlas", "file": "notes.md"},
+  {"wm_class": "sublime_text", "title": "• main.py (harbor) - Sublime Text (UNREGISTERED)", "product": "Sublime Text", "project": "harbor", "file": "main.py"},
+  {"wm_class": "sublime_text", "title": "Sublime Text", "product": "Sublime Text", "project": "(none)", "file": null},
+  {"wm_class": "Eclipse", "title": "workspace - atlas/src/main/java/App.java - Eclipse IDE", "product": "Eclipse", "project": "atlas", "file": "App.java"},
+  {"wm_class": "STM32CubeIDE", "title": "workspace_1.15 - harbor/Core/Src/main.c - STM32CubeIDE", "product": "STM32CubeIDE", "project": "harbor", "file": "main.c"},
+  {"wm_class": "Eclipse", "title": "workspace - Eclipse IDE", "product": "Eclipse", "project": "(none)", "file": null},
+  {"app_id": "org.qt-project.qtcreator", "title": "main.cpp @ atlas [main] - Qt Creator", "product": "Qt Creator", "project": "atlas", "file": "main.cpp", "branch": "main"},
+  {"app_id": "org.qt-project.qtcreator", "title": "widget.cpp* (src/app @ harbor) [feature/apex-17] - default - Qt Creator", "product": "Qt Creator", "project": "harbor", "file": "widget.cpp", "branch": "feature/apex-17"},
+  {"wm_class": "QtCreator", "title": "Qt Creator", "product": "Qt Creator", "project": "(none)", "file": null},
+  {"wm_class": "Arduino IDE", "title": "Blink | Arduino IDE 2.3.2", "product": "Arduino IDE", "project": "Blink", "file": null},
+  {"wm_class": "Arduino IDE", "title": "harbor_probe - config.h | Arduino IDE 2.3.2", "product": "Arduino IDE", "project": "harbor_probe", "file": "config.h"},
+  {"app_id": "org.gnome.TextEditor", "title": "notes.md (~/src/atlas) - Text Editor", "product": "Text Editor", "project": "(none)", "file": "notes.md"},
+  {"app_id": "org.gnome.TextEditor", "title": "Draft (Draft) - Text Editor", "product": "Text Editor", "project": "(none)", "file": "Draft"}
+ ]
+}

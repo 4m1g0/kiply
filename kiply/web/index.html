@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Kiply</title>
+  <link rel="icon" type="image/png" sizes="16x16" href="icon16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="icon32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="icon48.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="app-header" id="app-header" aria-label="Kiply">
+    <div class="header-inner">
+      <a class="brand" href="#/timeline"><span class="brand-mark" aria-hidden="true">K</span>Kiply</a>
+      <nav class="nav" id="nav" aria-label="Main"></nav>
+      <div id="chip-slot" class="tracker-chip" role="group" aria-label="Tracker status" hidden></div>
+      <div class="header-tools" id="tools"></div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="setup-slot"></div>
+    <div id="view"></div>
+    <div id="route-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  </main>
+  <noscript><p style="padding:16px">Kiply needs JavaScript. It makes no network requests outside this machine.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

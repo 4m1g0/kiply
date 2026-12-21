@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Kiply
+GenericName=Time tracker
+Comment=Open the Kiply activity tracker in your browser
+Exec=@LAUNCHER@ open
+Icon=@ICON@
+Terminal=false
+Categories=Office;Utility;
+Keywords=time;tracking;openproject;
+StartupNotify=false

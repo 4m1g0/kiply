@@ -1,0 +1,9 @@
+# pairing.json is a link made by install.sh to the daemon's token file: it must never be committed or packaged.
+pairing.json
+.pairing.json*
+# signing key and build output
+*.pem
+*.crx
+*.zip
+node_modules/
+__pycache__/

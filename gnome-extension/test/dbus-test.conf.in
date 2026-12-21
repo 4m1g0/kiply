@@ -1,0 +1,21 @@
+<!DOCTYPE busconfig PUBLIC "-//freedesktop//DTD D-Bus Bus Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/dbus/1.0/busconfig.dtd">
+<!--
+  Minimal, permissive bus configuration for the Kiply test harness.
+  Used for BOTH the throw-away session bus and the private stand-in "system" bus.
+  No <servicedir>, so nothing is ever auto-activated (no portals, evolution, gvfs, ...).
+  @LISTEN@ is substituted by the harness.
+-->
+<busconfig>
+  <type>session</type>
+  <keep_umask/>
+  <listen>@LISTEN@</listen>
+  <auth>EXTERNAL</auth>
+  <policy context="default">
+    <allow send_destination="*" eavesdrop="true"/>
+    <allow eavesdrop="true"/>
+    <allow own="*"/>
+  </policy>
+  <limit name="max_incoming_bytes">1000000000</limit>
+  <limit name="max_message_size">100000000</limit>
+</busconfig>

@@ -1,0 +1,8 @@
+{
+  "uuid": "kiply-test-helper@kiply.com",
+  "name": "Kiply test helper",
+  "description": "TEST ONLY. Exposes a D-Bus control interface (focus/minimize windows, simulate input, inspect lock state, eval) so the Kiply harness can drive a throw-away headless GNOME Shell. Never install this in a real session.",
+  "shell-version": ["49", "50", "51"],
+  "session-modes": ["user", "unlock-dialog"],
+  "version": 1
+}

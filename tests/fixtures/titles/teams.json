@@ -1,0 +1,163 @@
+{
+ "cases": [
+  {
+   "title": "Chat | Jane Doe | Microsoft Teams",
+   "kind": "chat",
+   "facets": {
+    "section": "chat",
+    "chat": "Jane Doe"
+   }
+  },
+  {
+   "title": "(3) Chat | Jane Doe | Contoso | Microsoft Teams",
+   "kind": "chat",
+   "facets": {
+    "section": "chat",
+    "chat": "Jane Doe"
+   }
+  },
+  {
+   "title": "Calendar | Microsoft Teams",
+   "kind": "section",
+   "facets": {
+    "section": "calendar"
+   }
+  },
+  {
+   "title": "Calendario | Microsoft Teams",
+   "kind": "section",
+   "facets": {
+    "section": "calendar"
+   }
+  },
+  {
+   "title": "(1) Actividad | Microsoft Teams",
+   "kind": "section",
+   "facets": {
+    "section": "activity"
+   }
+  },
+  {
+   "title": "Activity | Microsoft Teams",
+   "kind": "section",
+   "facets": {
+    "section": "activity"
+   }
+  },
+  {
+   "title": "Chat | Microsoft Teams",
+   "kind": "section",
+   "facets": {
+    "section": "chat"
+   }
+  },
+  {
+   "title": "Equipos | Microsoft Teams",
+   "kind": "section",
+   "facets": {
+    "section": "channel"
+   }
+  },
+  {
+   "title": "Llamadas | Microsoft Teams",
+   "kind": "section",
+   "facets": {
+    "section": "other"
+   }
+  },
+  {
+   "title": "Archivos | Microsoft Teams",
+   "kind": "section",
+   "facets": {
+    "section": "other"
+   }
+  },
+  {
+   "title": "General | Engineering | Microsoft Teams",
+   "kind": "channel",
+   "facets": {
+    "section": "channel",
+    "team": "Engineering",
+    "channel": "General"
+   }
+  },
+  {
+   "title": "General | Engineering | Contoso | Microsoft Teams",
+   "kind": "channel",
+   "facets": {
+    "section": "channel",
+    "team": "Engineering",
+    "channel": "General"
+   }
+  },
+  {
+   "title": "General | Ingenier\u00eda | Microsoft Teams",
+   "kind": "channel",
+   "facets": {
+    "section": "channel",
+    "team": "Ingenier\u00eda",
+    "channel": "General"
+   }
+  },
+  {
+   "title": "Weekly firmware sync | Microsoft Teams",
+   "kind": "meeting",
+   "facets": {
+    "section": "meeting",
+    "meeting": "Weekly firmware sync"
+   }
+  },
+  {
+   "title": "Reuni\u00f3n semanal | Microsoft Teams",
+   "kind": "meeting",
+   "facets": {
+    "section": "meeting",
+    "meeting": "Reuni\u00f3n semanal"
+   }
+  },
+  {
+   "title": "Microsoft Teams",
+   "kind": "app",
+   "facets": {
+    "section": "other"
+   }
+  },
+  {
+   "title": "(2) Microsoft Teams",
+   "kind": "app",
+   "facets": {
+    "section": "other"
+   }
+  },
+  {
+   "title": "Chat | Jane Doe | Microsoft Teams - Google Chrome",
+   "kind": "chat",
+   "facets": {
+    "section": "chat",
+    "chat": "Jane Doe"
+   }
+  },
+  {
+   "title": "Chat | Jane Doe | Microsoft Teams - Google Chrome - Work",
+   "kind": "chat",
+   "facets": {
+    "section": "chat",
+    "chat": "Jane Doe"
+   }
+  },
+  {
+   "title": "Something unexpected",
+   "kind": null,
+   "facets": {
+    "section": "other"
+   }
+  },
+  {
+   "title": "",
+   "kind": null,
+   "facets": {
+    "section": "other"
+   }
+  }
+ ]
+}

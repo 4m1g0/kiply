@@ -1,0 +1,69 @@
+{
+ "home": "/home/tester",
+ "cases": [
+  {
+   "title": "me@{host}:~/projects/atlas",
+   "expect": {
+    "user": "me",
+    "path": "/home/tester/projects/atlas",
+    "remote": false
+   }
+  },
+  {
+   "title": "me@{host}: ~/x",
+   "expect": {
+    "user": "me",
+    "path": "/home/tester/x",
+    "remote": false
+   }
+  },
+  {
+   "title": "me@{host}:/etc/systemd",
+   "expect": {
+    "user": "me",
+    "path": "/etc/systemd",
+    "remote": false
+   }
+  },
+  {
+   "title": "me@{host}:~",
+   "expect": {
+    "user": "me",
+    "path": "/home/tester",
+    "remote": false
+   }
+  },
+  {
+   "title": "me@build-server.example:~/src/x",
+   "expect": {
+    "user": "me",
+    "path": null,
+    "remote": true
+   }
+  },
+  {
+   "title": "me@build-server.example:/srv/app",
+   "expect": {
+    "user": "me",
+    "path": null,
+    "remote": true
+   }
+  },
+  {
+   "title": "\u2733 Some claude session \u2014 claude",
+   "expect": null
+  },
+  {
+   "title": "vim main.c",
+   "expect": null
+  },
+  {
+   "title": "",
+   "expect": null
+  },
+  {
+   "title": "me@{host}:relative/path",
+   "expect": null
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "cases": [
+  {
+   "title": "Mail - Jane Doe - Outlook",
+   "section": "mail"
+  },
+  {
+   "title": "Correo - Jane Doe - Outlook",
+   "section": "mail"
+  },
+  {
+   "title": "Calendar - Jane Doe - Outlook",
+   "section": "calendar"
+  },
+  {
+   "title": "Calendario - Jane Doe - Outlook",
+   "section": "calendar"
+  },
+  {
+   "title": "Contactos - Jane Doe - Outlook",
+   "section": "people"
+  },
+  {
+   "title": "Tareas pendientes - Jane Doe - Outlook",
+   "section": "tasks"
+  },
+  {
+   "title": "Quarterly numbers - Jane Doe - Outlook",
+   "section": "other"
+  },
+  {
+   "title": "Outlook",
+   "section": "other"
+  },
+  {
+   "title": "Inbox - Google Chrome",
+   "section": "other"
+  }
+ ]
+}

@@ -1,0 +1,1111 @@
+[
+ {
+  "name": "vscode default",
+  "window": {
+   "id": 2021,
+   "wm_class": "code",
+   "app_id": "com.visualstudio.code",
+   "title": "main.c - atlas - Visual Studio Code",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "vscode dirty",
+  "window": {
+   "id": 57006,
+   "wm_class": "code",
+   "app_id": null,
+   "title": "\u25cf main.c - atlas - Visual Studio Code",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "vscode multiroot",
+  "window": {
+   "id": 88058,
+   "wm_class": "code",
+   "app_id": null,
+   "title": "file - Untitled (Workspace) - Visual Studio Code",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "vscode recommended",
+  "window": {
+   "id": 53302,
+   "wm_class": "code",
+   "app_id": null,
+   "title": "readme.md - proj-beta - multi (Workspace) - Visual Studio Code",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "vscode no folder",
+  "window": {
+   "id": 51100,
+   "wm_class": "code",
+   "app_id": null,
+   "title": "main.c - Visual Studio Code",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "vscode remote",
+  "window": {
+   "id": 8961,
+   "wm_class": "code",
+   "app_id": null,
+   "title": "app.py - svc [SSH: build-box] - Visual Studio Code",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "vscode profile",
+  "window": {
+   "id": 7318,
+   "wm_class": "code",
+   "app_id": null,
+   "title": "readme.md - atlas - Work - Visual Studio Code",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "vscode insiders",
+  "window": {
+   "id": 41204,
+   "wm_class": "code-insiders",
+   "app_id": null,
+   "title": "a.c - proj - Visual Studio Code - Insiders",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "chrome github pr",
+  "window": {
+   "id": 78911,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "Add CSV export to reports by x \u00b7 Pull Request #482 - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://github.com/AcmeLabs/atlas/pull/482",
+   "title": "Add CSV export to reports by x \u00b7 Pull Request #482",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome github repo",
+  "window": {
+   "id": 56763,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "AcmeLabs/atlas - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://github.com/AcmeLabs/atlas",
+   "title": "GitHub - AcmeLabs/atlas",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome github long repo",
+  "window": {
+   "id": 99937,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://github.com/AcmeLabs/payment-gateway-server/pull/12/files",
+   "title": "PR",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome openproject",
+  "window": {
+   "id": 67562,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://openproject.acme.example/projects/apex/work_packages/4217/activity",
+   "title": "Add CSV export to reports - OpenProject",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome docs",
+  "window": {
+   "id": 20383,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://docs.google.com/document/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/edit",
+   "title": "Budget 2026",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome generic",
+  "window": {
+   "id": 7140,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://www.example.com/blog/post-title/comments",
+   "title": "A blog post",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome root",
+  "window": {
+   "id": 38922,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://example.com/",
+   "title": "Example",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome localhost dev",
+  "window": {
+   "id": 8465,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "http://localhost:3000/dashboard",
+   "title": "Dev",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome kiply ui",
+  "window": {
+   "id": 61142,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "Kiply - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "http://127.0.0.1:8731/",
+   "title": "Kiply",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome incognito flag",
+  "window": {
+   "id": 98258,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": null,
+   "title": null,
+   "window_type": "normal",
+   "incognito": true,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome incognito title",
+  "window": {
+   "id": 6118,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "News - Google Chrome (Incognito)",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "chrome ignored domain",
+  "window": {
+   "id": 95841,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://vault.bitwarden.com/#/vault",
+   "title": "Vault",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome no_title domain",
+  "window": {
+   "id": 56343,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://mail.google.com/mail/u/0/#inbox",
+   "title": "Inbox (3) - me@corp.com - Gmail",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome internal",
+  "window": {
+   "id": 34085,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "Settings - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": null,
+   "title": null,
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome unmatched",
+  "window": {
+   "id": 77878,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "Some page - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false,
+   "_browser_connected": true
+  },
+  "tab": null
+ },
+ {
+  "name": "chrome unmatched offline",
+  "window": {
+   "id": 57062,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "Some page - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "chrome owa tab",
+  "window": {
+   "id": 60747,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://outlook.office.com/mail/inbox/id/AAMkAGI2TG93AAA",
+   "title": "Inbox - Jane Doe - Outlook",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome teams tab",
+  "window": {
+   "id": 7470,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://teams.microsoft.com/v2/",
+   "title": "Chat | Jane Doe | Microsoft Teams",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome teams cloud tab",
+  "window": {
+   "id": 38610,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "x - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://teams.cloud.microsoft/",
+   "title": "Weekly sync | Microsoft Teams",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "chrome meet",
+  "window": {
+   "id": 97609,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "Meet - abc-defg-hij - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://meet.google.com/abc-defg-hij",
+   "title": "Meet - abc-defg-hij",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "teams pwa chat",
+  "window": {
+   "id": 43901,
+   "wm_class": "crx_ompifgpmddkgmclendfeacglnodjjndh",
+   "app_id": "chrome-ompifgpmddkgmclendfeacglnodjjndh-Default",
+   "title": "Chat | Jane Doe | Microsoft Teams",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "teams pwa channel",
+  "window": {
+   "id": 38969,
+   "wm_class": "crx_ompifgpmddkgmclendfeacglnodjjndh",
+   "app_id": null,
+   "title": "General | Engineering | Microsoft Teams",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "teams pwa meeting",
+  "window": {
+   "id": 79339,
+   "wm_class": "crx_ompifgpmddkgmclendfeacglnodjjndh",
+   "app_id": null,
+   "title": "Weekly firmware sync | Microsoft Teams",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "teams pwa calendar es",
+  "window": {
+   "id": 67013,
+   "wm_class": "crx_ompifgpmddkgmclendfeacglnodjjndh",
+   "app_id": null,
+   "title": "Calendario | Microsoft Teams",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "teams pwa unknown title",
+  "window": {
+   "id": 70738,
+   "wm_class": "crx_ompifgpmddkgmclendfeacglnodjjndh",
+   "app_id": null,
+   "title": "Totally new layout 42",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "teams for linux",
+  "window": {
+   "id": 5271,
+   "wm_class": "teams-for-linux",
+   "app_id": null,
+   "title": "(3) Chat | Jane Doe | Microsoft Teams",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "outlook pwa",
+  "window": {
+   "id": 17094,
+   "wm_class": "crx_faolnafnngnfdaknnbpnkhgohbobgegn",
+   "app_id": null,
+   "title": "Mail - Jane Doe - Outlook",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "outlook pwa subject",
+  "window": {
+   "id": 39244,
+   "wm_class": "crx_faolnafnngnfdaknnbpnkhgohbobgegn",
+   "app_id": null,
+   "title": "Quarterly numbers - Jane Doe - Outlook",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "unknown pwa",
+  "window": {
+   "id": 49682,
+   "wm_class": "crx_abcdefghijklmnopabcdefghijklmnop",
+   "app_id": null,
+   "title": "Some PWA page",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://web.example.com/chat/123",
+   "title": "chat with Bob",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": "Work",
+   "active": true
+  }
+ },
+ {
+  "name": "app window",
+  "window": {
+   "id": 69912,
+   "wm_class": "chrome-github.com__-Default",
+   "app_id": null,
+   "title": "GitHub",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "firefox",
+  "window": {
+   "id": 74079,
+   "wm_class": "firefox",
+   "app_id": null,
+   "title": "Mozilla Firefox",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "firefox private",
+  "window": {
+   "id": 15577,
+   "wm_class": "firefox",
+   "app_id": null,
+   "title": "Example \u2014 Mozilla Firefox Private Browsing",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "terminal prompt",
+  "window": {
+   "id": 45888,
+   "wm_class": "org.gnome.Ptyxis",
+   "app_id": null,
+   "title": "me@{host}:~/projects/atlas",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "terminal claude",
+  "window": {
+   "id": 43083,
+   "wm_class": "org.gnome.Ptyxis",
+   "app_id": null,
+   "title": "\u2733 Fix the build \u2014 claude",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "terminal remote",
+  "window": {
+   "id": 50744,
+   "wm_class": "kitty",
+   "app_id": null,
+   "title": "me@build-server.example:~/src",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "terminal recent",
+  "window": {
+   "id": 13828,
+   "wm_class": "alacritty",
+   "app_id": null,
+   "title": "Alacritty",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false,
+   "_recent_repo": {
+    "cwd": "/tmp",
+    "branch": "main",
+    "age_s": 30
+   }
+  },
+  "tab": null
+ },
+ {
+  "name": "gnome terminal",
+  "window": {
+   "id": 66321,
+   "wm_class": "gnome-terminal-server",
+   "app_id": null,
+   "title": "me@{host}:/etc",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "files",
+  "window": {
+   "id": 86950,
+   "wm_class": "org.gnome.Nautilus",
+   "app_id": null,
+   "title": "Documents",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "slack",
+  "window": {
+   "id": 95203,
+   "wm_class": "Slack",
+   "app_id": null,
+   "title": "general | Acme - Slack",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "zoom",
+  "window": {
+   "id": 31707,
+   "wm_class": "zoom",
+   "app_id": null,
+   "title": "Zoom Meeting",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "zoom workplace",
+  "window": {
+   "id": 27466,
+   "wm_class": "zoom",
+   "app_id": null,
+   "title": "Zoom Workplace",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "bitwarden",
+  "window": {
+   "id": 85003,
+   "wm_class": "bitwarden",
+   "app_id": null,
+   "title": "Bitwarden",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "keepass",
+  "window": {
+   "id": 23188,
+   "wm_class": "org.keepassxc.KeePassXC",
+   "app_id": null,
+   "title": "Passwords.kdbx - KeePassXC",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "no wm_class",
+  "window": {
+   "id": 66211,
+   "wm_class": null,
+   "app_id": null,
+   "title": "Mystery",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "empty",
+  "window": {
+   "id": 17384,
+   "wm_class": "",
+   "app_id": null,
+   "title": "",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "gnome settings",
+  "window": {
+   "id": 43393,
+   "wm_class": "gnome-control-center",
+   "app_id": null,
+   "title": "Settings",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "pycharm file",
+  "window": {
+   "id": 90001,
+   "wm_class": "jetbrains-pycharm",
+   "app_id": null,
+   "title": "atlas \u2013 reports/export.py",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "pycharm settings dialog",
+  "window": {
+   "id": 90002,
+   "wm_class": "jetbrains-pycharm",
+   "app_id": null,
+   "title": "Settings",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "clion with path",
+  "window": {
+   "id": 90003,
+   "wm_class": "jetbrains-clion",
+   "app_id": null,
+   "title": "harbor [~/src/harbor] \u2013 src/main.cpp [harbor]",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "zed",
+  "window": {
+   "id": 90004,
+   "wm_class": null,
+   "app_id": "dev.zed.Zed",
+   "title": "atlas \u2014 src/main.rs",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "sublime text",
+  "window": {
+   "id": 90005,
+   "wm_class": "sublime_text",
+   "app_id": null,
+   "title": "~/src/atlas/notes.md (atlas) - Sublime Text",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "eclipse",
+  "window": {
+   "id": 90006,
+   "wm_class": "Eclipse",
+   "app_id": null,
+   "title": "workspace - atlas/src/main/java/App.java - Eclipse IDE",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "qt creator",
+  "window": {
+   "id": 90007,
+   "wm_class": null,
+   "app_id": "org.qt-project.qtcreator",
+   "title": "main.cpp @ harbor [main] - Qt Creator",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "arduino ide",
+  "window": {
+   "id": 90008,
+   "wm_class": "Arduino IDE",
+   "app_id": null,
+   "title": "harbor_probe - config.h | Arduino IDE 2.3.2",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "gnome text editor",
+  "window": {
+   "id": 90009,
+   "wm_class": null,
+   "app_id": "org.gnome.TextEditor",
+   "title": "notes.md (~/src/atlas) - Text Editor",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "cursor",
+  "window": {
+   "id": 90010,
+   "wm_class": "Cursor",
+   "app_id": null,
+   "title": "export.py - atlas - Cursor",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "thunderbird folder",
+  "window": {
+   "id": 90011,
+   "wm_class": "thunderbird",
+   "app_id": null,
+   "title": "Inbox - jane.doe@example.net - Mozilla Thunderbird",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "thunderbird message",
+  "window": {
+   "id": 90012,
+   "wm_class": "thunderbird",
+   "app_id": null,
+   "title": "APEX-17 export review - Mozilla Thunderbird",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "evolution",
+  "window": {
+   "id": 90013,
+   "wm_class": null,
+   "app_id": "org.gnome.Evolution",
+   "title": "Inbox (3 unread)",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "geary composer",
+  "window": {
+   "id": 90014,
+   "wm_class": null,
+   "app_id": "org.gnome.Geary",
+   "title": "Harbor maintenance window",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "gmail message",
+  "window": {
+   "id": 90015,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "APEX-17 export review - jane.doe@example.net - Gmail - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://mail.google.com/mail/u/0/#inbox/FMfcgzQXJ",
+   "title": "APEX-17 export review - jane.doe@example.net - Gmail",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": null,
+   "active": true
+  }
+ },
+ {
+  "name": "gmail without tab",
+  "window": {
+   "id": 90016,
+   "wm_class": "google-chrome",
+   "app_id": null,
+   "title": "Inbox (5) - jane.doe@example.net - Gmail - Google Chrome",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": null
+ },
+ {
+  "name": "brave",
+  "window": {
+   "id": 90017,
+   "wm_class": "brave-browser",
+   "app_id": null,
+   "title": "Docs - Brave",
+   "pid": 4242,
+   "workspace": 0,
+   "minimized": false
+  },
+  "tab": {
+   "url": "https://wiki.acme.example/docs/atlas",
+   "title": "Docs",
+   "window_type": "normal",
+   "incognito": false,
+   "audible": false,
+   "instance": "i-1",
+   "label": null,
+   "active": true
+  }
+ }
+]

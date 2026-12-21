@@ -1,0 +1,7 @@
+{
+  "uuid": "kiply-test-useronly@kiply.com",
+  "name": "Kiply test: user-session-only extension",
+  "description": "TEST ONLY. Does nothing; supports only the 'user' session mode, like most real extensions, so that locking the screen makes GNOME Shell disable it and 'rebase' the extensions enabled after it.",
+  "shell-version": ["49", "50", "51"],
+  "version": 1
+}

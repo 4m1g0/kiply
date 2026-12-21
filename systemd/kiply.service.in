@@ -1,0 +1,83 @@
+# Kiply daemon: systemd USER unit template. install.sh renders it into
+# ~/.config/systemd/user/kiply.service (the upper-case words between at-signs below are replaced;
+# paths are canonical and validated to contain no spaces or quotes). Do not copy this file by hand.
+#
+# Why each hardening directive is here, and what it costs (docs/SPEC.md section 11):
+#
+#   UMask=0077                 every file the daemon creates is private to the user.
+#   NoNewPrivileges=yes        nothing it spawns (git, gh, pactl, notify-send) can gain privileges. It is
+#                              also what lets an unprivileged user service use the seccomp-based options
+#                              below.
+#   PrivateTmp=yes             a private /tmp and /var/tmp. The daemon needs nothing from the shared /tmp:
+#                              the session bus, the PipeWire/PulseAudio socket and the Wayland socket all
+#                              live in $XDG_RUNTIME_DIR, which stays visible.
+#   ProtectSystem=strict       the whole file system is read-only for the daemon except the paths listed
+#                              in ReadWritePaths. Reading $HOME (git repos, VS Code storage, /proc) is
+#                              unaffected. The byte-code cache is written by install.sh (compileall)
+#                              because the app directory is read-only at run time.
+#   ReadWritePaths             the two private directories of the app, plus ONE DOCUMENTED RELAXATION
+#                              that is skipped when the path does not exist (the leading "-"):
+#                                - ~/.config/Code/User: the opt-in "Set up VS Code" button writes ONE key
+#                                  into settings.json (plus a timestamped backup next to it). Without this
+#                                  the button would fail with a read-only file system error. If you do not
+#                                  use it, delete the last path.
+#                              THE PRICE: that directory holds files VS Code runs as code OUTSIDE this
+#                              sandbox (settings.json, tasks.json), so code running inside the daemon could
+#                              rewrite them. A narrower grant does not work: a single file cannot be replaced
+#                              atomically in a read-only directory.
+#                              The installed Chrome extension directory is deliberately NOT granted: it holds
+#                              code Chrome runs. Its pairing.json is a symbolic link (made by install.sh) to
+#                              extension.json in the config directory, which the daemon does write; an
+#                              unpacked extension follows that link (checked on Chrome 156).
+#                              packaging/verify-sandbox.sh --run reports the relaxation.
+#   RestrictAddressFamilies    only local sockets and IP. glibc falls back gracefully when AF_NETLINK is
+#                              refused (nothing in the daemon needs it).
+#   LockPersonality=yes        no execution-domain changes. RestrictNamespaces=yes: the daemon never needs
+#                              to create namespaces.
+#
+# Deliberately NOT set: ProtectHome (the daemon must read your repositories and VS Code storage),
+# PrivateDevices and ProtectKernel*/ProtectControlGroups (not in the specification, and nothing here
+# could be verified against a live session without touching the real systemd), MemoryDenyWriteExecute
+# (ctypes needs writable+executable memory).
+#
+# "connect() to an existing Unix socket" is not blocked by a read-only mount, which is why pactl,
+# notify-send and the session bus keep working under ProtectSystem=strict. If a future change needs
+# another writable path, add it to ReadWritePaths rather than loosening ProtectSystem.
+#
+# What this sandbox is NOT: a security boundary against code running inside the daemon. The session bus
+# stays reachable, and on it the user's systemd manager will start a transient unit without any of these
+# directives for the same user (reasoned from how the bus works, not tried here). The directives limit
+# accidents and the damage of an ordinary bug; they are defence in depth next to the 127.0.0.1-only
+# listener, the tokens and the review step before anything is pushed.
+# packaging/verify-sandbox.sh runs the real tools under exactly these directives in a transient unit.
+#
+# The ExecStartPre line re-creates the two private directories without the sandbox ("+" prefix) so a
+# deleted directory cannot make the namespace setup fail with a cryptic status 226/NAMESPACE. It is
+# best-effort ("-" prefix).
+
+[Unit]
+Description=Kiply activity tracker (local daemon, 127.0.0.1 only)
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStartPre=-+@MKDIR@ -p -m 0700 @CONFIG_DIR@ @DATA_DIR@
+ExecStart=@LAUNCHER@ serve
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=20
+SyslogIdentifier=kiply
+@ENVIRONMENT_LINES@
+
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=@CONFIG_DIR@ @DATA_DIR@ -@VSCODE_DIR@
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+LockPersonality=yes
+RestrictNamespaces=yes
+
+[Install]
+WantedBy=graphical-session.target

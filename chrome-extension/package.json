@@ -1,0 +1,10 @@
+{
+  "name": "kiply-chrome-extension",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kiply browser collector (Manifest V3). No dependencies; package.json only marks the .js files as ES modules for the Node unit tests.",
+  "scripts": {
+    "test:unit": "node --test test/*.test.mjs"
+  }
+}

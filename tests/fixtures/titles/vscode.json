@@ -1,0 +1,230 @@
+{
+ "roots": [
+  "proj-alpha",
+  "proj-beta",
+  "multi",
+  "svc",
+  "myext",
+  "proj"
+ ],
+ "profiles": [
+  "Work"
+ ],
+ "cases": [
+  {
+   "title": "main.c - proj-alpha - Visual Studio Code",
+   "expect": {
+    "file": "main.c",
+    "root": "proj-alpha",
+    "workspace": false,
+    "profile": null,
+    "dirty": false,
+    "folder": null
+   }
+  },
+  {
+   "title": "main.c - Visual Studio Code",
+   "expect": {
+    "file": "main.c",
+    "root": null
+   }
+  },
+  {
+   "title": "readme.md - multi (Workspace) - Visual Studio Code",
+   "expect": {
+    "file": "readme.md",
+    "root": "multi",
+    "workspace": true
+   }
+  },
+  {
+   "title": "readme.md - proj-beta - Work - Visual Studio Code",
+   "expect": {
+    "file": "readme.md",
+    "root": "proj-beta",
+    "profile": "Work"
+   }
+  },
+  {
+   "title": "\u25cf main.c - proj-alpha - Visual Studio Code",
+   "expect": {
+    "dirty": true,
+    "file": "main.c",
+    "root": "proj-alpha"
+   }
+  },
+  {
+   "title": "proj-alpha - Visual Studio Code",
+   "expect": {
+    "file": null,
+    "root": "proj-alpha"
+   }
+  },
+  {
+   "title": "Visual Studio Code",
+   "expect": {
+    "file": null,
+    "root": null
+   }
+  },
+  {
+   "title": "notes - draft - v2.md - proj-alpha - Visual Studio Code",
+   "expect": {
+    "file": "notes - draft - v2.md",
+    "root": "proj-alpha"
+   }
+  },
+  {
+   "title": "app.py - svc [SSH: build-box] - Visual Studio Code",
+   "expect": {
+    "file": "app.py",
+    "root": "svc",
+    "remote": "SSH: build-box"
+   }
+  },
+  {
+   "title": "[Extension Development Host] ext.ts - myext - Visual Studio Code",
+   "expect": {
+    "file": "ext.ts",
+    "root": "myext",
+    "extension_host": true
+   }
+  },
+  {
+   "title": "Untitled-1 - Untitled (Workspace) - Visual Studio Code",
+   "expect": {
+    "file": "Untitled-1",
+    "root": "Untitled",
+    "workspace": true
+   }
+  },
+  {
+   "title": "a.c - proj - Visual Studio Code - Insiders",
+   "expect": {
+    "file": "a.c",
+    "root": "proj"
+   }
+  },
+  {
+   "title": "a.c - proj - Code - OSS",
+   "expect": {
+    "file": "a.c",
+    "root": "proj"
+   }
+  },
+  {
+   "title": "a.c - proj - VSCodium",
+   "expect": {
+    "file": "a.c",
+    "root": "proj"
+   }
+  },
+  {
+   "title": "Google Chrome",
+   "expect": null
+  },
+  {
+   "title": "",
+   "expect": null
+  },
+  {
+   "title": "main.c - proj-alpha - proj-alpha - Visual Studio Code",
+   "expect": {
+    "file": "main.c",
+    "folder": "proj-alpha",
+    "root": "proj-alpha"
+   }
+  },
+  {
+   "title": "readme.md - proj-beta - multi (Workspace) - Visual Studio Code",
+   "expect": {
+    "file": "readme.md",
+    "folder": "proj-beta",
+    "root": "multi",
+    "workspace": true
+   }
+  },
+  {
+   "title": "proj-alpha - proj-alpha - Visual Studio Code",
+   "expect": {
+    "file": null,
+    "folder": "proj-alpha",
+    "root": "proj-alpha"
+   }
+  },
+  {
+   "title": "\u25cf readme.md - proj-beta - multi (Workspace) - Work - Visual Studio Code",
+   "expect": {
+    "dirty": true,
+    "file": "readme.md",
+    "folder": "proj-beta",
+    "root": "multi",
+    "profile": "Work"
+   }
+  },
+  {
+   "title": "Settings - multi (Workspace) - Visual Studio Code",
+   "expect": {
+    "file": "Settings",
+    "folder": null,
+    "root": "multi",
+    "workspace": true
+   }
+  },
+  {
+   "title": "Makefile - Visual Studio Code",
+   "expect": {
+    "file": "Makefile",
+    "root": null
+   }
+  },
+  {
+   "title": "[Extension Development Host] x.ts - myext - Visual Studio Code [Administrator]",
+   "expect": {
+    "file": "x.ts",
+    "root": "myext",
+    "extension_host": true
+   }
+  },
+  {
+   "title": "Welcome - Visual Studio Code",
+   "expect": {
+    "file": "Welcome",
+    "root": null,
+    "workspace": false
+   }
+  },
+  {
+   "title": "Untitled-1 - Visual Studio Code",
+   "expect": {
+    "file": "Untitled-1",
+    "root": null,
+    "workspace": false
+   }
+  },
+  {
+   "title": "Untitled (Workspace) - Visual Studio Code",
+   "expect": {
+    "file": null,
+    "root": "Untitled",
+    "workspace": true
+   }
+  },
+  {
+   "title": "main.c - Untitled (Workspace) [SSH: build-box] - Visual Studio Code",
+   "expect": {
+    "file": "main.c",
+    "root": "Untitled",
+    "workspace": true,
+    "remote": "SSH: build-box"
+   }
+  },
+  {
+   "title": "Welcome - atlas - Visual Studio Code",
+   "expect": {
+    "file": "Welcome",
+    "root": "atlas"
+   }
+  }
+ ]
+}

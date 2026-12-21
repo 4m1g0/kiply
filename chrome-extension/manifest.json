@@ -1,0 +1,94 @@
+{
+  "manifest_version": 3,
+  "name": "Kiply Browser Collector",
+  "short_name": "Kiply",
+  "description": "Reports which windows and tabs are open in Chrome (URL without query string) to the local Kiply daemon and, in Outlook on the web and Gmail, the subject and recipients of the open message (never its body) unless you turn that off in Kiply and, in Microsoft Teams on the web, whether you are in a call and its meeting name while meetings are enabled in Kiply. Nothing leaves this computer.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "120",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0y038ZhSnCKovVIIi6O0B5Mb3MJk6PLdZI6Pni87btwwWOIwV3usnLOqjZAM1LFPm/3qvUukfxTmEquQz5ms+H7rXs4asHjtq45k1oUKbN3phzgz1+EaDHIn+aR0bc9u8MHN+UIZBQRQ+Wp2r3xc5g4AP4rvLxlDK191h1nWdTMC4iPR1EO82OQE3T0PjPyXl5f9tkGPxshaAg4/dw+iFphoSgVCpfpkyU6JbqmtdZ15pTZXqu8Glxvyhlg/boA1cio5aQb6ZsfYRsTmkXl5rdLhlr+LNLshO5JTbgFLzCoBNfkeWQFC/FoPBFvJH5wL94fkSO0le5MoS4ifKIeVaQIDAQAB",
+  "incognito": "spanning",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "https://outlook.office.com/*",
+    "https://outlook.office365.com/*",
+    "https://outlook.live.com/*",
+    "https://outlook.cloud.microsoft/*",
+    "https://outlook.office.us/*",
+    "https://outlook.office365.us/*",
+    "https://outlook.com/*",
+    "https://mail.google.com/*",
+    "https://teams.microsoft.com/*",
+    "https://teams.cloud.microsoft/*",
+    "https://teams.live.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://outlook.office.com/*",
+        "https://outlook.office365.com/*",
+        "https://outlook.live.com/*",
+        "https://outlook.cloud.microsoft/*",
+        "https://outlook.office.us/*",
+        "https://outlook.office365.us/*",
+        "https://outlook.com/*"
+      ],
+      "js": [
+        "content/outlook.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://mail.google.com/*"
+      ],
+      "js": [
+        "content/gmail.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://teams.microsoft.com/*",
+        "https://teams.cloud.microsoft/*",
+        "https://teams.live.com/*"
+      ],
+      "js": [
+        "content/teams.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_title": "Kiply browser collector",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
